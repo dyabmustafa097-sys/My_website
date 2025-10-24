@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الفعاليات - دليل فعاليات المدينة</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="assets/img/logo.png"
+              alt="شعار دليل فعاليات المدينة"
+              width="40"
+              height="40"
+              class="d-inline-block align-text-top"
+            />
+            دليل فعاليات المدينة
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="events.html">الفعاليات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">عن الدليل</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">اتصل بنا</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="container my-5">
+      <h1 class="mb-4 text-center fw-bold">جميع الفعاليات</h1>
+
+      <div class="row mb-4 g-2">
+        <div class="col-md-4">
+          <input
+            type="text"
+            id="searchInput"
+            class="form-control"
+            placeholder="ابحث عن فعالية..."
+          />
+        </div>
+        <div class="col-md-4">
+          <select id="categoryFilter" class="form-select">
+            <option value="">جميع التصنيفات</option>
+            <option value="ثقافة">ثقافة</option>
+            <option value="رياضة">رياضة</option>
+            <option value="موسيقى">موسيقى</option>
+            <option value="تعليم">تعليم</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <select id="sortEvents" class="form-select">
+            <option value="">ترتيب حسب...</option>
+            <option value="date">التاريخ</option>
+            <option value="title">العنوان</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row" id="allEvents">
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <h5>دليل فعاليات المدينة</h5>
+            <p>منصة شاملة للتعريف بجميع الفعاليات في مدينتك</p>
+          </div>
+          <div class="col-md-4">
+            <h5>روابط سريعة</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-light">الرئيسية</a></li>
+              <li><a href="events.html" class="text-light">الفعاليات</a></li>
+              <li><a href="about.html" class="text-light">عن الدليل</a></li>
+              <li><a href="contact.html" class="text-light">اتصل بنا</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h5>معلومات التواصل</h5>
+            <p>البريد الإلكتروني: info@cityevents.com</p>
+            <p>الهاتف: 0123456789</p>
+            <div class="social-links">
+              <a href="#" class="text-light me-2">فيسبوك</a>
+              <a href="#" class="text-light me-2">تويتر</a>
+              <a href="#" class="text-light">إنستغرام</a>
+            </div>
+          </div>
+        </div>
+        <hr class="my-4" />
+        <div class="text-center">
+          <p>&copy; 2025 دليل فعاليات المدينة. جميع الحقوق محفوظة.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/events.js"></script>
+  </body>
+</html>

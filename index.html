@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>دليل فعاليات المدينة</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+          <a class="navbar-brand fw-bold text-primary" href="index.html">
+            <img
+              src="assets/img/logo.png"
+              alt="شعار دليل فعاليات المدينة"
+              width="40"
+              height="40"
+              class="me-2"
+            />
+            دليل فعاليات المدينة
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="events.html">الفعاليات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">عن الدليل</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">اتصل بنا</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="container my-5">
+      <!-- Hero -->
+      <section class="hero-section text-center mb-5">
+        <h1 class="display-4 fw-bold mb-3">اكتشف فعاليات مدينتك</h1>
+        <p class="lead">
+          استكشف أحدث الفعاليات الثقافية والرياضية والترفيهية في مدينتك
+        </p>
+        <a href="events.html" class="btn btn-primary btn-lg mt-3"
+          >استعرض جميع الفعاليات</a
+        >
+      </section>
+
+      <!-- فريق العمل -->
+
+      <section class="mb-5">
+        <h2 class="section-title mb-4">فريق العمل</h2>
+
+        <div class="row">
+          <div class="col-md-4">
+            <div class="team-member">
+              <h4>سراج حمدان</h4>
+              <h5>id: 311483</h5>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="team-member">
+              <h4>سارة حيدر</h4>
+              <h5>id: 299729</h5>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="team-member">
+              <h4>دياب موسى مصطفى</h4>
+              <h5>id: deab_288328</h5>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Events -->
+      <section class="featured-events mb-5">
+        <h2 class="section-title mb-4">فعاليات بارزة هذا الأسبوع</h2>
+        <div
+          id="featuredEventsCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="assets/img/event1.jpg"
+                class="d-block w-100"
+                alt="مهرجان الموسيقى"
+              />
+              <div class="carousel-caption">
+                <h5>مهرجان الموسيقى السنوي</h5>
+                <p>من 15 إلى 20 سبتمبر 2025</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="assets/img/event2.jpg"
+                class="d-block w-100"
+                alt="معرض الفنون"
+              />
+              <div class="carousel-caption">
+                <h5>معرض الفنون التشكيلية</h5>
+                <p>من 18 إلى 25 سبتمبر 2025</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="assets/img/event3.jpg"
+                class="d-block w-100"
+                alt="ماراثون المدينة"
+              />
+              <div class="carousel-caption">
+                <h5>ماراثون المدينة الخيري</h5>
+                <p>22 سبتمبر 2025</p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#featuredEventsCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#featuredEventsCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Quick Categories -->
+      <section class="quick-categories mb-5">
+        <h2 class="section-title mb-4">تصنيفات سريعة</h2>
+        <div class="row text-center">
+          <div class="col-md-3 col-6 mb-3">
+            <a
+              href="events.html?category=ثقافة"
+              class="btn btn-outline-primary btn-category"
+              >ثقافة</a
+            >
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <a
+              href="events.html?category=رياضة"
+              class="btn btn-outline-primary btn-category"
+              >رياضة</a
+            >
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <a
+              href="events.html?category=موسيقى"
+              class="btn btn-outline-primary btn-category"
+              >موسيقى</a
+            >
+          </div>
+          <div class="col-md-3 col-6 mb-3">
+            <a
+              href="events.html?category=تعليم"
+              class="btn btn-outline-primary btn-category"
+              >تعليم</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest Events -->
+      <section class="latest-events">
+        <h2 class="section-title mb-4">أحدث الفعاليات</h2>
+        <div class="row" id="latestEventsGrid"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <h5>دليل فعاليات المدينة</h5>
+            <p>منصة شاملة للتعريف بجميع الفعاليات في مدينتك</p>
+          </div>
+          <div class="col-md-4">
+            <h5>روابط سريعة</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="text-light">الرئيسية</a></li>
+              <li><a href="events.html" class="text-light">الفعاليات</a></li>
+              <li><a href="about.html" class="text-light">عن الدليل</a></li>
+              <li><a href="contact.html" class="text-light">اتصل بنا</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h5>معلومات التواصل</h5>
+            <p>البريد الإلكتروني: info@cityevents.com</p>
+            <p>الهاتف: 0123456789</p>
+            <div class="social-links">
+              <a href="#" class="text-light me-2">فيسبوك</a>
+              <a href="#" class="text-light me-2">تويتر</a>
+              <a href="#" class="text-light">إنستغرام</a>
+            </div>
+          </div>
+        </div>
+        <hr class="my-4" />
+        <div class="text-center">
+          <p>&copy; 2025 دليل فعاليات المدينة. جميع الحقوق محفوظة.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
